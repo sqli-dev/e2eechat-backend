@@ -13,8 +13,7 @@
 
 <script>
     document.getElementById('loginForm').addEventListener('submit', async (e) => {
-        e.preventDefault(); // blokuje standardowe submit + redirect
-
+        e.preventDefault();
         const login = document.getElementById('login').value;
         const password = document.getElementById('password').value;
 
@@ -25,7 +24,7 @@
         });
 
         const data = await response.json();
-        console.log(data); // tutaj masz wynik z API w JSON
+        console.log(data);
     });
 </script>
 </body>
